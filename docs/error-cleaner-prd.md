@@ -523,7 +523,7 @@ VITE v7.1.4  ready in 1957 ms
   ➜  press h + enter to show help
 (!) Failed to run dependency scan. Skipping dependency pre-bundling. Error:
   Failed to scan for dependencies from entries:
-  C:/Users/you/Projects/jonsoc/packages/web/index.html
+  <repo>/packages/web/index.html
 
   ✘ [ERROR] Missing "./convex/_generated/api" specifier in "@jonsoc/convex" package [plugin vite:dep-scan]
 
